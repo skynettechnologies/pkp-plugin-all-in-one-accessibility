@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: All in One Accessibility\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-17 00:00+0000\n"
+"PO-Revision-Date: 2025-10-17 00:00+0000\n"
+"Last-Translator: Skynet Technologies\n"
+"Language-Team: Azerbaijani\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: ChatGPT GPT-5\n"
+
+# ---------------------------------------------------------------------------
+# Plugin Information
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.displayName"
+msgstr "Hamısı Bir Yerdə Əlçatanlıq®"
+
+msgid "plugins.generic.allinoneaccessibility.description"
+msgstr "Hamısı Bir Yerdə Əlçatanlıq ilə Veb Əlçatanlığını Tez Tətbiq Edin!"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.description"
+msgstr ""
+"<p>Hamısı Bir Yerdə Əlçatanlıq®-ı aktiv edin və saytınızda əsas veb əlçatanlıq təkmilləşdirmələrini tez tətbiq edin. "
+"Plugin, widget rəngi, mövqeyi və ölçüsünü fərdiləşdirməyə imkan verir və bütün istifadəçilər üçün daha yaxşı əlçatanlıq təmin edir.</p>\n"
+"<p>Daha çox qabaqcıl əlçatanlıq xüsusiyyətləri üçün tam Pro versiyasına yüksəldin. "
+"<a href=\"https://ada.skynettechnologies.us/trial-subscription\" target=\"_blank\">Skynet Technologies</a> saytına baxın.</p>"
+
+# ---------------------------------------------------------------------------
+# Settings Labels
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.colorcode"
+msgstr "Widget Rəngi (Hex Kod)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.position"
+msgstr "Widget Mövqeyi"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.widget_size"
+msgstr "Widget Ölçüsü"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_x_value"
+msgstr "Fərdi Üfüqi Ofset (X-ox, px ilə)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_y_value"
+msgstr "Fərdi Şaquli Ofset (Y-ox, px ilə)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_direction"
+msgstr "Fərdi Mövqe İstiqaməti"
+
+# ---------------------------------------------------------------------------
+# Validation / Info Text
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.colorcode.description"
+msgstr "Əlçatanlıq widget-ınızın rəngini fərdiləşdirmək üçün düzgün hex rəng kodu daxil edin (məsələn: FF5733)."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.position.description"
+msgstr "Əlçatanlıq ikonunun saytınızda harada görünməsini seçin."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.widget_size.description"
+msgstr "Əlçatanlıq widget ikonunuz üçün istədiyiniz ölçünü seçin."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position.description"
+msgstr "Əlçatanlıq ikonunun mövqeyini piksel dəqiqliyi ilə tənzimləyin (0–250px)."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.upgrade_notice"
+msgstr "Daha çox əlçatanlıq alətləri və xüsusiyyətlərini açmaq üçün tam versiyaya yüksəldin."

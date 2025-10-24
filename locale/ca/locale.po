@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: All in One Accessibility\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-17 00:00+0000\n"
+"PO-Revision-Date: 2025-10-17 00:00+0000\n"
+"Last-Translator: Skynet Technologies\n"
+"Language-Team: Catalan\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: ChatGPT GPT-5\n"
+
+# ---------------------------------------------------------------------------
+# Plugin Information
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.displayName"
+msgstr "Tot en Un Accessibilitat®"
+
+msgid "plugins.generic.allinoneaccessibility.description"
+msgstr "Implementació ràpida d'accessibilitat web amb Tot en Un Accessibilitat!"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.description"
+msgstr ""
+"<p>Activeu Tot en Un Accessibilitat® per implementar ràpidament les millores essencials "
+"d'accessibilitat web al vostre lloc. El connector permet personalitzar el color, la posició i la mida del widget, "
+"proporcionant millor accessibilitat per a tots els usuaris.</p>\n"
+"<p>Actualitzeu a la versió Pro completa per obtenir funcions avançades addicionals d'accessibilitat. "
+"Visiteu <a href=\"https://ada.skynettechnologies.us/trial-subscription\" target=\"_blank\">Skynet Technologies</a> per obtenir més informació.</p>"
+
+# ---------------------------------------------------------------------------
+# Settings Labels
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.colorcode"
+msgstr "Color del Widget (Codi Hex)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.position"
+msgstr "Posició del Widget"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.widget_size"
+msgstr "Mida del Widget"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_x_value"
+msgstr "Desplaçament Horitzontal Personalitzat (Eix X en px)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_y_value"
+msgstr "Desplaçament Vertical Personalitzat (Eix Y en px)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_direction"
+msgstr "Direcció de la Posició Personalitzada"
+
+# ---------------------------------------------------------------------------
+# Validation / Info Text
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.colorcode.description"
+msgstr "Introduïu un codi de color hexadecimal vàlid (per exemple: FF5733) per personalitzar el color del vostre widget d'accessibilitat."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.position.description"
+msgstr "Seleccioneu on hauria d'aparèixer la icona d'accessibilitat al vostre lloc web."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.widget_size.description"
+msgstr "Trieu la mida preferida per a la icona del widget d'accessibilitat."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position.description"
+msgstr "Ajusteu la posició de la icona d'accessibilitat amb precisió de píxels (0–250px)."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.upgrade_notice"
+msgstr "Actualitzeu a la versió completa per desbloquejar més eines i funcions d'accessibilitat."

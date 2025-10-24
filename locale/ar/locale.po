@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: All in One Accessibility\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-17 00:00+0000\n"
+"PO-Revision-Date: 2025-10-17 00:00+0000\n"
+"Last-Translator: Skynet Technologies\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: ChatGPT GPT-5\n"
+
+# ---------------------------------------------------------------------------
+# Plugin Information
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.displayName"
+msgstr "الكل في واحد لإمكانية الوصول®"
+
+msgid "plugins.generic.allinoneaccessibility.description"
+msgstr "تنفيذ سريع لإمكانية الوصول إلى الويب باستخدام الكل في واحد لإمكانية الوصول!"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.description"
+msgstr ""
+"<p>قم بتمكين الكل في واحد لإمكانية الوصول® لتنفيذ تحسينات إمكانية الوصول الأساسية على موقعك بسرعة. "
+"يتيح البرنامج المساعد تخصيص لون الأداة وموقعها وحجمها، مما يوفر وصولاً أفضل لجميع المستخدمين.</p>\n"
+"<p>قم بالترقية إلى النسخة الكاملة Pro للحصول على ميزات وصول متقدمة إضافية. "
+"قم بزيارة <a href=\"https://ada.skynettechnologies.us/trial-subscription\" target=\"_blank\">Skynet Technologies</a> لمعرفة المزيد.</p>"
+
+# ---------------------------------------------------------------------------
+# Settings Labels
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.colorcode"
+msgstr "لون الأداة (رمز سداسي عشري)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.position"
+msgstr "موضع الأداة"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.widget_size"
+msgstr "حجم الأداة"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_x_value"
+msgstr "الإزاحة الأفقية المخصصة (المحور X بوحدة px)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_y_value"
+msgstr "الإزاحة العمودية المخصصة (المحور Y بوحدة px)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_direction"
+msgstr "اتجاه الموضع المخصص"
+
+# ---------------------------------------------------------------------------
+# Validation / Info Text
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.colorcode.description"
+msgstr "أدخل رمز لون سداسي عشري صالح (مثل: FF5733) لتخصيص لون أداة الوصول الخاصة بك."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.position.description"
+msgstr "اختر المكان الذي يجب أن يظهر فيه أيقونة الوصول على موقعك."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.widget_size.description"
+msgstr "اختر الحجم المفضل لأيقونة أداة الوصول الخاصة بك."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position.description"
+msgstr "اضبط موضع أيقونة الوصول بدقة بكسل (0–250px)."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.upgrade_notice"
+msgstr "قم بالترقية إلى النسخة الكاملة لفتح المزيد من أدوات وميزات الوصول."

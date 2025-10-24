@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: All in One Accessibility\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-17 00:00+0000\n"
+"PO-Revision-Date: 2025-10-17 00:00+0000\n"
+"Last-Translator: Skynet Technologies\n"
+"Language-Team: English (United States)\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: ChatGPT GPT-5\n"
+
+
+# ---------------------------------------------------------------------------
+# Plugin Information
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.displayName"
+msgstr "All in One Accessibility®"
+
+msgid "plugins.generic.allinoneaccessibility.description"
+msgstr "Quick Web Accessibility Implementation with All In One Accessibility!"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.description"
+msgstr ""
+"<p>Enable All in One Accessibility® to quickly implement essential web "
+"accessibility enhancements on your OJS website. The plugin allows "
+"customization of widget color, position, and size, providing better "
+"accessibility for all users.</p>\n"
+"<p>Upgrade to the full Pro version for additional advanced accessibility "
+"features. Visit <a href=\"https://ada.skynettechnologies.us/trial-subscription\" "
+"target=\"_blank\">Skynet Technologies</a> to learn more.</p>"
+
+# ---------------------------------------------------------------------------
+# Settings Labels
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.colorcode"
+msgstr "Widget Color (Hex Code)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.position"
+msgstr "Widget Position"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.widget_size"
+msgstr "Widget Size"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_x_value"
+msgstr "Custom Horizontal Offset (X-axis in px)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_y_value"
+msgstr "Custom Vertical Offset (Y-axis in px)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_direction"
+msgstr "Custom Position Direction"
+
+# ---------------------------------------------------------------------------
+# Validation / Info Text
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.colorcode.description"
+msgstr "Enter a valid hex color code (e.g., FF5733) to customize your accessibility widget’s color."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.position.description"
+msgstr "Select where the accessibility icon should appear on your site."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.widget_size.description"
+msgstr "Choose the preferred size for your accessibility widget icon."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position.description"
+msgstr "Fine-tune the accessibility icon’s position with pixel precision (0–250px)."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.upgrade_notice"
+msgstr "Upgrade to the full version to unlock more accessibility tools and features."

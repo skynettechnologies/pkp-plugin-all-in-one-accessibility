@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: All in One Accessibility\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-17 00:00+0000\n"
+"PO-Revision-Date: 2025-10-17 00:00+0000\n"
+"Last-Translator: Skynet Technologies\n"
+"Language-Team: Danish\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: ChatGPT GPT-5\n"
+
+# ---------------------------------------------------------------------------
+# Plugin Information
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.displayName"
+msgstr "Alt i Én Tilgængelighed®"
+
+msgid "plugins.generic.allinoneaccessibility.description"
+msgstr "Hurtig implementering af webtilgængelighed med Alt i Én Tilgængelighed!"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.description"
+msgstr ""
+"<p>Aktivér Alt i Én Tilgængelighed® for hurtigt at implementere grundlæggende "
+"tilgængelighedsforbedringer på dit websted. Plugin'et giver mulighed for at tilpasse "
+"widgetens farve, placering og størrelse, hvilket sikrer bedre tilgængelighed for alle brugere.</p>\n"
+"<p>Opgrader til den fulde Pro-version for yderligere avancerede tilgængelighedsfunktioner. "
+"Besøg <a href=\"https://ada.skynettechnologies.us/trial-subscription\" target=\"_blank\">Skynet Technologies</a> for at lære mere.</p>"
+
+# ---------------------------------------------------------------------------
+# Settings Labels
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.colorcode"
+msgstr "Widgetfarve (Hex-kode)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.position"
+msgstr "Widgetplacering"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.widget_size"
+msgstr "Widgetstørrelse"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_x_value"
+msgstr "Brugerdefineret horisontal forskydning (X-akse i px)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_y_value"
+msgstr "Brugerdefineret vertikal forskydning (Y-akse i px)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_direction"
+msgstr "Retning for brugerdefineret placering"
+
+# ---------------------------------------------------------------------------
+# Validation / Info Text
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.colorcode.description"
+msgstr "Indtast en gyldig hex-farvekode (f.eks. FF5733) for at tilpasse farven på din tilgængelighedswidget."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.position.description"
+msgstr "Vælg, hvor tilgængelighedsikonet skal vises på dit websted."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.widget_size.description"
+msgstr "Vælg den foretrukne størrelse for tilgængelighedswidgetens ikon."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position.description"
+msgstr "Finjuster tilgængelighedsikonets placering med pixelpræcision (0–250px)."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.upgrade_notice"
+msgstr "Opgrader til fuld version for at låse op for flere tilgængelighedsværktøjer og funktioner."

@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: All in One Accessibility\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-17 00:00+0000\n"
+"PO-Revision-Date: 2025-10-17 00:00+0000\n"
+"Last-Translator: Skynet Technologies\n"
+"Language-Team: Greek\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: ChatGPT GPT-5\n"
+
+# ---------------------------------------------------------------------------
+# Plugin Information
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.displayName"
+msgstr "Όλα σε Ένα Προσβασιμότητα®"
+
+msgid "plugins.generic.allinoneaccessibility.description"
+msgstr "Γρήγορη εφαρμογή προσβασιμότητας στο Web με το Όλα σε Ένα Προσβασιμότητα!"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.description"
+msgstr ""
+"<p>Ενεργοποιήστε το Όλα σε Ένα Προσβασιμότητα® για να εφαρμόσετε γρήγορα βασικές "
+"βελτιώσεις προσβασιμότητας στον ιστότοπό σας. Το πρόσθετο επιτρέπει την προσαρμογή "
+"του χρώματος, της θέσης και του μεγέθους του widget, παρέχοντας καλύτερη προσβασιμότητα σε όλους τους χρήστες.</p>\n"
+"<p>Αναβαθμίστε στην πλήρη έκδοση Pro για πρόσθετες προηγμένες δυνατότητες προσβασιμότητας. "
+"Επισκεφθείτε το <a href=\"https://ada.skynettechnologies.us/trial-subscription\" target=\"_blank\">Skynet Technologies</a> για περισσότερες πληροφορίες.</p>"
+
+# ---------------------------------------------------------------------------
+# Settings Labels
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.colorcode"
+msgstr "Χρώμα Widget (Hex Κωδικός)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.position"
+msgstr "Θέση Widget"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.widget_size"
+msgstr "Μέγεθος Widget"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_x_value"
+msgstr "Προσαρμοσμένη Οριζόντια Μετατόπιση (Άξονας X σε px)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_y_value"
+msgstr "Προσαρμοσμένη Κάθετη Μετατόπιση (Άξονας Y σε px)"
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position_direction"
+msgstr "Κατεύθυνση Προσαρμοσμένης Θέσης"
+
+# ---------------------------------------------------------------------------
+# Validation / Info Text
+# ---------------------------------------------------------------------------
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.colorcode.description"
+msgstr "Εισάγετε έναν έγκυρο δεκαεξαδικό κωδικό χρώματος (π.χ., FF5733) για να προσαρμόσετε το χρώμα του widget προσβασιμότητας."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.position.description"
+msgstr "Επιλέξτε πού θα εμφανίζεται το εικονίδιο προσβασιμότητας στον ιστότοπό σας."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.widget_size.description"
+msgstr "Επιλέξτε το προτιμώμενο μέγεθος για το εικονίδιο του widget προσβασιμότητας."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.custom_position.description"
+msgstr "Ρυθμίστε τη θέση του εικονιδίου προσβασιμότητας με ακρίβεια pixel (0–250px)."
+
+msgid "plugins.generic.allinoneaccessibility.manager.settings.upgrade_notice"
+msgstr "Αναβαθμίστε στην πλήρη έκδοση για να ξεκλειδώσετε περισσότερα εργαλεία και λειτουργίες προσβασιμότητας."
